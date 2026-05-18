@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryGreen">#4CAF50</color>        <!-- Light green -->
+    <color name="primaryDark">#121212</color>         <!-- Black-ish -->
+    <color name="primaryWhite">#FFFFFF</color>        <!-- White -->
+    <color name="backgroundLight">#F5FFF5</color>     <!-- Very light green tint -->
+    <color name="textDark">#1A1A1A</color>
+    <color name="textLight">#888888</color>
+</resources>
